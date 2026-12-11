@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-235216-EC56-FiniteCharacteristicSetsOfOrientableMatroids",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Which finite sets $P$ of primes are the exact characteristic set of some finite orientable matroid $M$? Determine this for every $P$, including the empty set. The required equality is\n$$\nP=\\{\\,\\operatorname{char} K \\mid K\\text{ is a field over which }M\\text{ is linearly representable}\\,\\}.\n$$\nGive a single computable criterion that decides membership in this class from a finite list of the primes in $P$. The answer must depend only on the set of entries.",
+          "title": "Finite characteristic sets of orientable matroids",
+          "value": "Classify which finite sets of prime characteristics arise as the exact linear representation characteristic set of a finite orientable matroid."
+        },
+        "zh": {
+          "statement": "哪些有限素数集合 $P$ 恰好是某个有限可定向拟阵 $M$ 的特征集合？请对所有这样的 $P$ 给出分类，包括空集。所求等式为\n$$\nP=\\{\\,\\operatorname{char} K \\mid K\\in\\mathcal{F}(M)\\,\\},\n$$\n其中 $\\mathcal{F}(M)$ 表示 $M$ 可在其上作线性表示的全体域。给出一个统一的可计算判据，从 $P$ 的素数列表判断它是否属于所求的类别。判定结果只取决于列表元素组成的集合。",
+          "title": "可定向拟阵的有限特征集合",
+          "value": "分类哪些有限素数集合能够恰好由某个有限可定向拟阵的全部线性表示域的特征组成。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Santiago Morales"
+        ],
+        "locator": "Section Five, Question Five point Two, on page eleven of the first arXiv version of the December 2026 preprint.",
+        "path": "README.md",
+        "prior_credit": "Santiago Morales posed the orientable classification question. J. Kahn established existence for finite sets of primes in the unrestricted matroid setting, as cited by Morales. Morales established every singleton case and gave a sufficient construction from representable spikes with a dependent transversal.",
+        "revision": "c54d86f9e8c9a63f75324be5aeeca26509086ee8",
+        "sha256": "b1682cad2958d1b5d23461d038bd03ee06c8b4d13090bd1c4bac89956fd95973"
+      },
+      "state": "preparing",
+      "target_digest": "d977582fd027c4f87d9dac99f89c92ba0a3c6286cb3455ed8857f2adabbfa40b"
+    }
+  }
 }
